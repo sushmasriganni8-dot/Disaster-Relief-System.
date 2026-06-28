@@ -34,3 +34,26 @@ Before running the application, make sure you have:
 1. **Install Dependencies**:
    ```bash
    npm install
+   Start MongoDB: Make sure your local MongoDB server is running on mongodb://127.0.0.1:27017/.
+
+Run the Server:
+
+bash
+
+
+node server.js
+Access the App: Open your browser and navigate to http://localhost:5000.
+
+🌐 API Endpoints
+Auth: /auth/register, /auth/login
+Donors: /donors/ (GET, POST, DELETE)
+Resources: /resources/ (GET, POST, DELETE)
+Volunteers: /volunteers/ (GET, POST, DELETE)
+Distribution: /distribution/ (GET, POST, DELETE)
+☁️ Deployment (Render + MongoDB Atlas)
+Database: Create a free cluster on MongoDB Atlas and copy the connection string.
+Platform: Create a new Web Service on Render.
+Settings:
+Build Command: npm install
+Start Command: node server.js
+Environment Variables: Add MONGODB_URI with your MongoDB Atlas connection string.
